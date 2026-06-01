@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comercial XYZ - Control de Stock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Centro de Productos para computadoras</h1>
+        <p>Control de productos</p>
+    </header>
+
+    <main>
+        <section class="formulario">
+            <h2>Ingreso de Productos</h2>
+
+            <input type="text" id="producto" placeholder="Nombre del producto">
+            <button onclick="agregarProducto()">Agregar Producto</button>
+        </section>
+
+        <section class="inventario">
+            <h2>Lista de Productos</h2>
+            <ul id="listaProductos"></ul>
+
+            <div class="info">
+                <p><strong>Primer Producto:</strong> <span id="primerProducto">Ninguno</span></p>
+                <p><strong>Último Producto:</strong> <span id="ultimoProducto">Ninguno</span></p>
+                <p><strong>Total de Productos:</strong> <span id="totalProductos">0</span></p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026-05-31. Natalia Pineda 4to Computacion <br>
+        Clave 29</p>
+    </footer>
+    <script src="script/productos.js"></script>
+
+</body>
+</html>
